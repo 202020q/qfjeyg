@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>秋色之风 - 我的世界Java插件服</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,"Microsoft Yahei",sans-serif}
+body{
+background:#0b0f16;color:#fff;
+background-image:url(https://picsum.photos/id/1073/1920/1080);
+background-size:cover;background-attachment:fixed;background-blend-mode:soft-light;
+}
+.container{max-width:1100px;margin:auto;padding:20px}
+.header{
+text-align:center;padding:60px 20px;margin-bottom:30px;
+background:rgba(0,0,0,0.6);border-bottom:3px solid #5cff9a;
+}
+h1{font-size:44px;color:#5cff9a;margin-bottom:10px;text-shadow:0 0 12px #39b869}
+.sub{font-size:18px;color:#ddd}
+.card{
+background:rgba(15,20,30,0.9);border:1px solid #5cff9a33;
+border-radius:14px;padding:28px;margin:24px 0;backdrop-filter:blur(6px);
+}
+h2{color:#5cff9a;margin-bottom:18px;font-size:24px;border-left:5px solid #5cff9a;padding-left:10px}
+.ip{
+background:#161b27;padding:16px 20px;border-radius:10px;
+font-size:22px;font-weight:bold;color:#5cff9a;cursor:pointer;transition:.2s
+}
+.ip:hover{background:#1e2533}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:10px}
+.item{background:#161b27;padding:16px;border-radius:10px;border-left:3px solid #5cff9a}
+.btn{
+display:inline-block;background:#5cff9a;color:#111;padding:12px 26px;
+border-radius:8px;margin:10px 5px;text-decoration:none;font-weight:bold;transition:.2s
+}
+.btn:hover{transform:scale(1.05);background:#7affe7}
+.footer{text-align:center;padding:40px;color:#888}
+</style>
+</head>
+<body>
+
+<div class="header">
+<h1>🌌 秋色之风 · Java插件服</h1>
+<p class="sub">26.12 插件服 | 纯净不腻 | 长期稳定 | 无VIP无氪金</p>
+</div>
+
+<div class="container">
+
+<div class="card">
+<h2>🌐 服务器IP（点击复制）</h2>
+<div class="ip" onclick="copy()">mm.rainplay.cn:28846</div>
+<p style="margin-top:10px;color:#aaa">支持：Java 1.10~26.12 | 正版/离线均可进</p>
+</div>
+
+<div class="card">
+<h2>📌 服务器信息</h2>
+<div class="grid">
+<div class="item">版本：Java 1.10~26.12</div>
+<div class="item">模式：插件生存 · 趣味魔改</div>
+<div class="item">在线：24小时开放</div>
+<div class="item">性能：高配置 不卡顿 不掉线</div>
+<div class="item">管理：公平公正 无权限乱玩</div>
+<div class="item">特色：经济｜领地｜任务｜副本</div>
+</div>
+</div>
+
+<div class="card">
+<h2>🧩 插件特色（核心玩法）</h2>
+<div class="grid">
+<div class="item">✅ 领地插件 / 防熊安全</div>
+<div class="item">✅ 经济系统 / 商店交易</div>
+<div class="item">✅ 任务插件 / 每日奖励</div>
+<div class="item">✅ 宠物坐骑 / 趣味强化</div>
+<div class="item">✅ 锁箱 / 锁门 / 防偷东西</div>
+</div>
+</div>
+
+<div class="card">
+<h2>🎮 游戏体验</h2>
+<ul style="line-height:2;font-size:16px;padding-left:10px">
+<li>不破坏原版体验，插件适度增强，好玩不腻</li>
+<li>无VIP、无氪金道具、全靠自己肝</li>
+<li>红石可用、建筑自由、生存真实</li>
+<li>定期活动：PVP竞技、建筑大赛、寻宝</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>📞 加入交流群</h2>
+<a class="btn" href="#">QQ群：1102273529</a>
+
+
+<div class="card">
+<h2>📖 进服教程</h2>
+<p>1. 打开我的世界Java版 → 多人游戏</p>
+<p>2. 添加服务器 → 粘贴IP：mm.rainplay.cn:28846</p>
+<p>3. 直接进入，输入 /register 密码 注册即可玩</p>
+</div>
+
+</div>
+
+<div class="footer">
+© 2026 秋色之风插件服 | 
+</div>
+
+<script>
+function copy(){
+navigator.clipboard.writeText("mm.rainplay.cn:28846");
+alert("IP已复制！直接粘贴进服即可");
+}
+</script>
+</body>
+</html>
